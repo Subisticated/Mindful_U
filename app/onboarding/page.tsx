@@ -60,7 +60,7 @@ export default function OnboardingPage() {
   return (
     <div className="space-y-8">
       <PageHeader
-        title="Welcome to MindCare"
+        title="Welcome to Mindful U"
         description="Your journey to better mental health starts here. Let's get to know you better."
       />
 
